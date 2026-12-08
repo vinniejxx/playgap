@@ -2,10 +2,13 @@
 
 ## 线上访问
 
+**Orkestr 公网访问**：<https://playgap.orkestr.run/>  
 **GitHub Pages**：<https://vinniejxx.github.io/playgap/>  
 **GitHub 仓库**：<https://github.com/vinniejxx/playgap>
 
-> 直接打开线上地址即可浏览。桌面端与移动端使用同一套响应式页面；移动端右上角为汉堡菜单，向下滚动后右下角出现返回顶部按钮。
+> 直接打开任意线上地址即可浏览。桌面端与移动端使用同一套响应式页面；移动端右上角为汉堡菜单，向下滚动后右下角出现返回顶部按钮。
+>
+> 如当前网络无法直连 `orkestr.run`，可开启系统代理 / VPN 后访问 Orkestr 地址，或使用 GitHub Pages 备用入口。
 
 ---
 
@@ -74,20 +77,41 @@
 | 1440 / 768 / 390 响应式 | 无横向溢出 |
 | GitHub Pages 线上页面 | 5 页全部 HTTP 200 |
 | GitHub Pages 关键资源 | 样式 / JS / SVG 全部 200 |
+| Orkestr 线上页面 | 5 页全部 HTTP 200 |
+| Orkestr 关键资源 | 5 张样式表 / JS / SVG 全部 200 |
 
 数据文件：
 
 - [`tests/test-results.json`](tests/test-results.json)
 - [`tests/http-links.json`](tests/http-links.json)
 - [`tests/deploy-check.json`](tests/deploy-check.json)
+- [`tests/orkestr-check.json`](tests/orkestr-check.json)
 
 ---
 
 ## 四、部署说明
 
+### 两个公网入口
+
+| 平台 | 地址 | 说明 |
+| --- | --- | --- |
+| **Orkestr** | <https://playgap.orkestr.run/> | 通过 Orkestr Console 创建项目并部署；项目名 `playgap` |
+| GitHub Pages | <https://vinniejxx.github.io/playgap/> | 仓库 `vinniejxx/playgap`，`main` 分支根目录 |
+
+### Orkestr 部署
+
+- 控制台：<https://console.orkestr.eu/dashboard>
+- 项目：`playgap`
+- 构建来源：`https://github.com/vinniejxx/playgap.git`，`main` 分支
+- 公开域名：`playgap.orkestr.run`
+- 部署流程：`orkestr init` → `orkestr deploy .`
+- 最近一次部署：2026-12-08，构建、健康检查、证书全部通过
+- 验证记录：[`tests/orkestr-check.json`](tests/orkestr-check.json)
+
+### GitHub Pages 部署
+
 | 项目 | 内容 |
 | --- | --- |
-| 平台 | GitHub Pages |
 | 仓库 | `vinniejxx/playgap` |
 | 分支 | `main` |
 | 发布目录 | 仓库根目录 `/` |
@@ -102,7 +126,11 @@ git commit -m "update: 修改说明"
 git push origin main
 ```
 
-推送后 GitHub Pages 自动重新构建，通常 1–2 分钟内生效。
+推送后 GitHub Pages 自动重新构建；如使用 Orkestr，再执行：
+
+```bash
+orkestr deploy .
+```
 
 ---
 
@@ -135,6 +163,7 @@ part4/
 │   ├── test-results.json
 │   ├── http-links.json
 │   ├── deploy-check.json
+│   ├── orkestr-check.json
 │   └── screenshots/            交互状态截图
 ├── README.md
 └── 版权与素材来源.md

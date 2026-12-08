@@ -1,0 +1,41 @@
+{
+  "base": "https://playgap.orkestr.run/",
+  "pages": [
+    {
+      "page": "index.html",
+      "url": "https://playgap.orkestr.run/index.html",
+      "status": 200,
+      "title": "游隙 PLAYGAP｜把有限的时间，交给值得的游戏",
+      "bytes": 13326
+    },
+    {
+      "page": "library.html",
+      "url": "https://playgap.orkestr.run/library.html",
+      "status": 200,
+      "title": "游戏库｜游隙 PLAYGAP",
+      "bytes": 23606
+    },
+    {
+      "page": "game-detail.html?id=tundra-post",
+      "url": "https://playgap.orkestr.run/game-detail.html?id=tundra-post",
+      "status": 200,
+      "title": "苔原邮差｜游隙 PLAYGAP",
+      "bytes": 11130
+    },
+    {
+      "page": "features.html",
+      "url": "https://playgap.orkestr.run/features.html",
+      "status": 200,
+      "title": "编辑推荐｜游隙 PLAYGAP",
+      "bytes": 9188
+    },
+    {
+      "page": "about.html",
+      "url": "https://playgap.orkestr.run/about.html",
+      "status": 200,
+      "title": "关于与投稿｜游隙 PLAYGAP",
+      "bytes": 11816
+    }
+  ],
+  "errors": []
+}
