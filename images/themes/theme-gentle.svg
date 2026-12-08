@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="不想打打杀杀，只想被温柔接住 专题封面">
+    <defs>
+      <filter id="t3-grain" x="0" y="0" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.86" numOctaves="2" seed="9" stitchTiles="stitch" result="n"/>
+        <feColorMatrix in="n" type="saturate" values="0"/>
+        <feComponentTransfer><feFuncA type="linear" slope="0.5"/></feComponentTransfer>
+      </filter>
+      <linearGradient id="t3-fade" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#F1EADD" stop-opacity="0"/><stop offset="1" stop-color="#F1EADD"/>
+      </linearGradient>
+    </defs>
+    <rect width="1200" height="800" fill="#F1EADD"/>
+    
+<rect x="700" y="120" width="390" height="470" fill="#DCE3D5"/>
+<path d="M700 590 V 320 Q 700 120 895 120 Q 1090 120 1090 320 V 590 Z" fill="#DCE3D5"/>
+<path d="M700 590 V 320 Q 700 120 895 120 Q 1090 120 1090 320 V 590" fill="none" stroke="#5F7A5E" stroke-width="10"/>
+<path d="M895 120 V 590 M700 400 H 1090" stroke="#5F7A5E" stroke-width="6" opacity="0.8"/>
+<circle cx="960" cy="300" r="60" fill="#E6C27A"/>
+<path d="M700 520 Q 850 488 1090 520" fill="none" stroke="#5F7A5E" stroke-width="2.5" opacity="0.5"/>
+<g transform="translate(650 430)">
+  <path d="M40 0 H 140 L 126 130 H 54 Z" fill="#B86F4A"/>
+  <rect x="30" y="-12" width="120" height="22" rx="9" fill="#A85C36"/>
+  <path d="M90 -6 C 60 -56 18 -58 6 -108 C 54 -96 82 -72 92 -38 C 100 -78 132 -104 180 -112 C 170 -58 138 -30 100 -12" fill="#5F7A5E"/>
+  <path d="M90 -6 C 90 -44 98 -72 112 -94" fill="none" stroke="#415B45" stroke-width="2"/>
+</g>
+<path d="M760 590 H 1140 L 1110 700 H 720 Z" fill="#E9D6B8" opacity="0.7"/>
+<g stroke="#5F7A5E" stroke-width="2" opacity="0.45" fill="none">
+  <path d="M600 180 q 30 -18 60 0"/><path d="M632 210 q 24 -14 48 0"/>
+</g>
+<text x="120" y="540" fill="#3E5F4E" fill-opacity="0.65" font-family="'IBM Plex Mono',monospace" font-size="13" letter-spacing="2">SLOW / NO FAIL STATE</text>
+
+    <rect y="500" width="1200" height="150" fill="url(#t3-fade)"/>
+    <rect x="36" y="36" width="1128" height="728" fill="none" stroke="#1C242B" stroke-opacity="0.20"/>
+    <text x="72" y="88" fill="#1C242B" font-family="'Noto Sans SC',sans-serif" font-size="15" letter-spacing="2.6">主题策展 / 03</text>
+    <text x="1128" y="88" text-anchor="end" fill="#1C242B" fill-opacity="0.62" font-family="'IBM Plex Mono',Consolas,monospace" font-size="12" letter-spacing="2">CURATED / GENTLE</text>
+    <line x1="72" y1="108" x2="1128" y2="108" stroke="#1C242B" stroke-opacity="0.20"/>
+    <text x="72" y="560" fill="#1C242B" font-family="'Noto Serif SC',serif" font-size="54" font-weight="600">不想打打杀杀，</text><text x="72" y="624" fill="#1C242B" font-family="'Noto Serif SC',serif" font-size="54" font-weight="600">只想被温柔接住</text>
+    <text x="72" y="700" fill="#1C242B" fill-opacity="0.64" font-family="'Noto Sans SC',sans-serif" font-size="17" letter-spacing="1">没有倒计时，也没有失败惩罚。</text>
+    <line x1="72" y1="724" x2="1128" y2="724" stroke="#1C242B" stroke-opacity="0.22"/>
+    <text x="72" y="752" fill="#1C242B" fill-opacity="0.56" font-family="'Noto Sans SC',sans-serif" font-size="12" letter-spacing="1.4">游隙 PLAYGAP · 编辑策展</text>
+    <text x="1128" y="752" text-anchor="end" fill="#1C242B" fill-opacity="0.62" font-family="'IBM Plex Mono',Consolas,monospace" font-size="12" letter-spacing="2">03 款游戏</text>
+    <rect width="1200" height="800" filter="url(#t3-grain)" opacity="0.05" style="mix-blend-mode:multiply"/>
+    </svg>

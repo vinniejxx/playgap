@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200" role="img" aria-label="庭院午后 原创封面">
+    <defs>
+    <filter id="ca-grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.86" numOctaves="2" seed="7" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.5"/></feComponentTransfer>
+    </filter>
+    <pattern id="ca-dots" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="1.2" cy="1.2" r="0.7" fill="#1C242B" opacity="0.10"/>
+    </pattern>
+    
+      <linearGradient id="ca-fade" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#F1E4C9" stop-opacity="0"/>
+        <stop offset="1" stop-color="#F1E4C9"/>
+      </linearGradient>
+    </defs>
+    <rect width="900" height="1200" fill="#F1E4C9"/>
+    
+    <rect x="0" y="108" width="900" height="830" fill="#F1E4C9"/>
+    <path d="M160 640 V 340 Q 160 168 340 168 Q 520 168 520 340 V 640 Z" fill="#DCE3D5"/>
+    <path d="M160 640 V 340 Q 160 168 340 168 Q 520 168 520 340 V 640" fill="none" stroke="#7E8D77" stroke-width="8"/>
+    <circle cx="400" cy="300" r="70" fill="#E6C27A"/>
+    <path d="M160 520 Q 300 470 520 520" fill="none" stroke="#7E8D77" stroke-width="3" opacity="0.5"/>
+    <path d="M340 168 V 640 M160 430 H 520" stroke="#7E8D77" stroke-width="5" opacity="0.7"/>
+    <path d="M560 638 L 860 638 L 830 900 L 590 900 Z" fill="#E3D3B8" opacity="0.7"/>
+    <path d="M520 640 L 900 640 L 900 900 L 560 900 Z" fill="#D9C7A9" opacity="0.35"/>
+    <g transform="translate(604 560)">
+      <rect x="0" y="94" width="78" height="16" rx="6" fill="#8E5D3F"/>
+      <path d="M10 94 L 14 166 L 66 166 L 70 94 Z" fill="#B86F4A"/>
+      <path d="M38 94 C 20 50 -6 46 -10 8 C 22 18 38 34 40 60 C 44 30 62 8 92 0 C 88 42 68 64 44 78" fill="#5F7A5E"/>
+      <path d="M42 92 C 42 52 48 26 58 8" fill="none" stroke="#415B45" stroke-width="2"/>
+    </g>
+    <g transform="translate(154 612)">
+      <path d="M0 40 L 12 120 L 26 120 L 20 40 Z" fill="#415B45"/>
+      <path d="M60 40 L 48 120 L 34 120 L 40 40 Z" fill="#415B45"/>
+      <rect x="0" y="22" width="60" height="24" rx="6" fill="#C9774A"/>
+      <path d="M0 28 Q 30 4 60 28" fill="none" stroke="#A85C36" stroke-width="5"/>
+    </g>
+    <g transform="translate(620 762)">
+      <ellipse cx="56" cy="26" rx="56" ry="18" fill="#B48B5E"/>
+      <rect x="0" y="26" width="112" height="8" fill="#8E6B46"/>
+      <path d="M14 34 L 22 118 L 30 118 L 34 34" stroke="#6E5034" stroke-width="4"/>
+      <path d="M96 34 L 88 118 L 80 118 L 76 34" stroke="#6E5034" stroke-width="4"/>
+      <path d="M44 18 q -12 -30 2 -48 q 12 -16 0 -34" fill="none" stroke="#FAF6EE" stroke-width="2" opacity="0.6"/>
+    </g>
+    <g fill="#7E8D77" opacity="0.55">
+      <path d="M706 840 q 20 -60 58 -66 q -4 46 -40 72 Z"/>
+      <path d="M760 856 q 34 -46 74 -40 q -14 44 -58 58 Z"/>
+    </g>
+    <rect x="214" y="662" width="250" height="18" fill="#E9D6B8"/>
+    <path d="M228 680 L 450 680 L 466 900 L 210 900 Z" fill="#F5EBD7" opacity="0.65"/>
+    
+    <rect x="0" y="820" width="900" height="140" fill="url(#ca-fade)"/>
+    
+    <rect x="40" y="40" width="820" height="1120" fill="none" stroke="#1C242B" stroke-opacity="0.20"/>
+    <text x="62" y="88" fill="#1C242B" fill-opacity="0.82" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" letter-spacing="2.4">游隙收录</text>
+    <text x="838" y="88" text-anchor="end" fill="#1C242B" fill-opacity="0.62" font-family="'IBM Plex Mono',Consolas,monospace" font-size="12" letter-spacing="2">PLAYGAP / 2026</text>
+    <line x1="62" y1="108" x2="838" y2="108" stroke="#1C242B" stroke-opacity="0.20"/>
+    <text x="62" y="1002" fill="#1C242B" font-family="'Noto Serif SC','STZhongsong',serif" font-size="82" font-weight="600" letter-spacing="1">庭院午后</text>
+    <text x="64" y="1044" fill="#1C242B" fill-opacity="0.70" font-family="'IBM Plex Mono',Consolas,monospace" font-size="15" letter-spacing="3.2">COURTYARD AFTERNOON</text>
+    <line x1="62" y1="1080" x2="838" y2="1080" stroke="#1C242B" stroke-opacity="0.24"/>
+    <text x="62" y="1118" fill="#1C242B" fill-opacity="0.58" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12" letter-spacing="0.6">虚构作品 · 课程示例</text>
+    <text x="838" y="1118" text-anchor="end" fill="#1C242B" fill-opacity="0.58" font-family="'IBM Plex Mono',Consolas,monospace" font-size="12" letter-spacing="2">NO. 05</text>
+    <rect x="40" y="40" width="820" height="1120" fill="url(#ca-dots)"/>
+    <rect x="0" y="0" width="900" height="1200" filter="url(#ca-grain)" opacity="0.055" style="mix-blend-mode:multiply"/>
+    
+    </svg>

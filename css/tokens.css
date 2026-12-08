@@ -1,0 +1,152 @@
+/* =========================================================
+   游隙 PLAYGAP · Design Tokens v1.0
+   用途：全站颜色、字体、字号、间距、圆角、阴影与动效基线
+   原则：纸感编辑风；墨色为主，柿子橙只用于行动点
+   ========================================================= */
+
+:root {
+  /* ---------- 01. Color · 墨色 / Ink ---------- */
+  --color-ink-900: #1c242b;   /* 主文字、深色底、页脚 */
+  --color-ink-700: #38434c;   /* 次级标题、正文强调 */
+  --color-ink-500: #5e6871;   /* 次级正文，AA 通过 */
+  --color-ink-300: #9aa4ab;   /* 仅装饰、禁用态，不用于正文 */
+  --color-ink-100: #d7dde1;
+
+  /* ---------- 02. Color · 纸色 / Paper ---------- */
+  --color-paper-50: #faf6ee;  /* 页面底色 */
+  --color-paper-100: #f1eadd; /* 分区底色、标签底 */
+  --color-paper-200: #e2d7c5; /* 分隔线、描边 */
+  --color-white: #ffffff;     /* 卡片、输入框 */
+
+  /* ---------- 03. Color · 品牌强调 / Accent ---------- */
+  --color-accent-600: #b84a2c; /* 主按钮、链接强调，白字 5.18:1 */
+  --color-accent-500: #d46a49; /* 装饰、悬停光晕，不用于小字 */
+  --color-accent-100: #f5ddd2; /* 强调浅底 */
+  --color-accent-on-dark: #f2b49b; /* 深色底上的强调文字 */
+
+  /* ---------- 04. Color · 辅助 / Secondary ---------- */
+  --color-moss-700: #3e5f4e;   /* 二级强调、成功、标签文字 */
+  --color-moss-100: #dde7dd;
+  --color-gold-500: #b88a45;   /* 仅装饰线、编辑印章 */
+  --color-danger-600: #a33a2b;
+  --color-info-700: #2f5e7a;
+  --color-focus: #2f6f6b;      /* 键盘焦点环 */
+
+  /* ---------- 05. Color · 语义映射 / Semantic ---------- */
+  --color-bg: var(--color-paper-50);
+  --color-surface: var(--color-white);
+  --color-surface-soft: var(--color-paper-100);
+  --color-text: var(--color-ink-900);
+  --color-text-secondary: var(--color-ink-500);
+  --color-text-muted: var(--color-ink-300);
+  --color-border: var(--color-paper-200);
+  --color-border-strong: var(--color-ink-300);
+  --color-action: var(--color-accent-600);
+  --color-action-hover: #9c3b22;
+  --color-link: var(--color-accent-600);
+
+  /* ---------- 06. Typography · 字体 ---------- */
+  --font-display: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STZhongsong", serif;
+  --font-sans: "Noto Sans SC", "Source Han Sans SC", "Microsoft YaHei", "PingFang SC", sans-serif;
+  --font-mono: "IBM Plex Mono", "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* ---------- 07. Typography · 字号 / 行高 ---------- */
+  --text-display: clamp(2.75rem, 5vw, 4rem);      /* 64 / 69 */
+  --text-h1: clamp(2rem, 3.4vw, 2.75rem);         /* 44 / 52 */
+  --text-h2: clamp(1.625rem, 2.4vw, 2rem);        /* 32 / 40 */
+  --text-h3: 1.5rem;                              /* 24 / 32 */
+  --text-h4: 1.25rem;                             /* 20 / 28 */
+  --text-body-lg: 1.125rem;                       /* 18 / 30 */
+  --text-body: 1rem;                              /* 16 / 28 */
+  --text-sm: 0.875rem;                            /* 14 / 22 */
+  --text-xs: 0.75rem;                             /* 12 / 18 */
+
+  --leading-display: 1.08;
+  --leading-heading: 1.25;
+  --leading-body: 1.75;
+  --leading-tight: 1.4;
+
+  --tracking-display: 0.01em;
+  --tracking-heading: 0.01em;
+  --tracking-body: 0.01em;
+  --tracking-caps: 0.14em;
+
+  /* ---------- 08. Space · 8px 基准 ---------- */
+  --space-1: 0.25rem;  /*  4 */
+  --space-2: 0.5rem;   /*  8 */
+  --space-3: 0.75rem;  /* 12 */
+  --space-4: 1rem;     /* 16 */
+  --space-5: 1.5rem;   /* 24 */
+  --space-6: 2rem;     /* 32 */
+  --space-7: 3rem;     /* 48 */
+  --space-8: 4rem;     /* 64 */
+  --space-9: 6rem;     /* 96 */
+  --space-10: 8rem;    /* 128 */
+
+  --section-space: clamp(4rem, 8vw, 6rem);
+  --card-gap: var(--space-5);
+  --page-gutter: clamp(1rem, 3vw, 2rem);
+
+  /* ---------- 09. Layout · 栅格 ---------- */
+  --container-max: 75rem;      /* 1200 */
+  --container-wide: 82.5rem;   /* 1320 */
+  --grid-columns: 12;
+  --grid-gutter: var(--space-5);
+  --header-height: 4.5rem;     /* 72 */
+  --reading-width: 42rem;      /* 约 672px，正文舒适阅读宽度 */
+  --touch-target: 2.75rem;     /* 44，最小点击区域 */
+
+  /* ---------- 10. Radius · 圆角 ---------- */
+  --radius-xs: 0.25rem;   /*  4 小标签 */
+  --radius-sm: 0.5rem;    /*  8 按钮、输入框 */
+  --radius-md: 0.75rem;   /* 12 图片 */
+  --radius-lg: 1rem;      /* 16 卡片 */
+  --radius-xl: 1.5rem;    /* 24 大面板 */
+  --radius-pill: 999px;   /* 胶囊标签 */
+
+  /* ---------- 11. Border & Shadow ---------- */
+  --border-hairline: 1px solid var(--color-border);
+  --border-strong: 1px solid var(--color-border-strong);
+  --shadow-1: 0 2px 8px rgb(28 36 43 / 0.04);
+  --shadow-2: 0 8px 24px rgb(28 36 43 / 0.06);
+  --shadow-3: 0 18px 48px rgb(28 36 43 / 0.10);
+  --focus-ring: 0 0 0 3px var(--color-paper-50), 0 0 0 5px var(--color-focus);
+
+  /* ---------- 12. Motion ---------- */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-fast: 160ms;
+  --duration-base: 240ms;
+  --duration-slow: 400ms;
+
+  /* ---------- 13. Z-index ---------- */
+  --z-base: 1;
+  --z-sticky: 50;
+  --z-header: 100;
+  --z-drawer: 300;
+  --z-toast: 500;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --text-display: 2.5rem;
+    --text-h1: 2rem;
+    --text-h2: 1.625rem;
+    --text-h3: 1.375rem;
+    --header-height: 4rem;
+    --section-space: 4rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+    --duration-base: 0ms;
+    --duration-slow: 0ms;
+  }
+}

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200" role="img" aria-label="午夜便利店 原创封面">
+    <defs>
+    <filter id="mc-grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.86" numOctaves="2" seed="7" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.5"/></feComponentTransfer>
+    </filter>
+    <pattern id="mc-dots" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="1.2" cy="1.2" r="0.7" fill="#1C242B" opacity="0.10"/>
+    </pattern>
+    
+      <linearGradient id="mc-fade" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#2E2A44" stop-opacity="0"/>
+        <stop offset="1" stop-color="#2E2A44"/>
+      </linearGradient>
+    </defs>
+    <rect width="900" height="1200" fill="#2E2A44"/>
+    
+    <defs>
+      <linearGradient id="mc-glow" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#F4D79B"/><stop offset="1" stop-color="#D89C5B"/>
+      </linearGradient>
+    </defs>
+    <rect x="0" y="108" width="900" height="830" fill="#2E2A44"/>
+    <circle cx="751" cy="141" r="1.6" fill="#FAF6EE" opacity="0.35"/><circle cx="70" cy="359" r="1" fill="#FAF6EE" opacity="0.25"/><circle cx="475" cy="389" r="1.6" fill="#FAF6EE" opacity="0.5"/><circle cx="252" cy="342" r="0.8" fill="#FAF6EE" opacity="0.35"/><circle cx="715" cy="300" r="1.6" fill="#FAF6EE" opacity="0.25"/><circle cx="753" cy="342" r="1.2" fill="#FAF6EE" opacity="0.7"/><circle cx="176" cy="366" r="0.8" fill="#FAF6EE" opacity="0.25"/><circle cx="330" cy="249" r="1" fill="#FAF6EE" opacity="0.25"/><circle cx="389" cy="291" r="0.8" fill="#FAF6EE" opacity="0.5"/><circle cx="120" cy="348" r="0.8" fill="#FAF6EE" opacity="0.7"/><circle cx="618" cy="323" r="2" fill="#FAF6EE" opacity="0.25"/><circle cx="609" cy="383" r="1.2" fill="#FAF6EE" opacity="0.7"/><circle cx="369" cy="264" r="1.2" fill="#FAF6EE" opacity="0.25"/><circle cx="621" cy="280" r="1" fill="#FAF6EE" opacity="0.25"/><circle cx="689" cy="265" r="0.8" fill="#FAF6EE" opacity="0.25"/><circle cx="57" cy="160" r="2" fill="#FAF6EE" opacity="0.35"/><circle cx="172" cy="317" r="1" fill="#FAF6EE" opacity="0.25"/><circle cx="791" cy="263" r="2" fill="#FAF6EE" opacity="0.5"/><circle cx="412" cy="385" r="1.2" fill="#FAF6EE" opacity="0.35"/><circle cx="366" cy="314" r="2" fill="#FAF6EE" opacity="0.25"/><circle cx="314" cy="313" r="0.8" fill="#FAF6EE" opacity="0.7"/><circle cx="620" cy="316" r="2" fill="#FAF6EE" opacity="0.5"/><circle cx="509" cy="320" r="2" fill="#FAF6EE" opacity="0.25"/><circle cx="354" cy="311" r="1.6" fill="#FAF6EE" opacity="0.7"/>
+    <circle cx="700" cy="250" r="74" fill="#E8D6AC" opacity="0.9"/>
+    <path d="M0 590 L 900 590 V 938 H0Z" fill="#211E34"/>
+    <rect x="150" y="330" width="600" height="430" fill="#3B3558"/>
+    <rect x="178" y="358" width="544" height="258" fill="url(#mc-glow)"/>
+    <rect x="178" y="358" width="544" height="258" fill="none" stroke="#F1EADD" stroke-opacity="0.5" stroke-width="4"/>
+    <g stroke="#8B5A3C" stroke-width="2" opacity="0.8">
+      <path d="M178 438 H722"/><path d="M178 518 H722"/>
+      <path d="M300 358 V616"/><path d="M460 358 V616"/><path d="M604 358 V616"/>
+    </g>
+    <g fill="#B84A2C" opacity="0.8">
+      <rect x="198" y="466" width="26" height="34"/><rect x="240" y="466" width="26" height="34"/><rect x="326" y="546" width="32" height="30"/><rect x="376" y="546" width="32" height="30"/>
+      <rect x="486" y="466" width="30" height="34"/><rect x="530" y="466" width="30" height="34"/><rect x="628" y="546" width="30" height="30"/>
+    </g>
+    <g fill="#41534A" opacity="0.9">
+      <rect x="198" y="390" width="70" height="28"/><rect x="326" y="390" width="112" height="16"/><rect x="486" y="390" width="98" height="22"/>
+    </g>
+    <rect x="178" y="616" width="544" height="18" fill="#5A4B3A"/>
+    <rect x="590" y="634" width="132" height="148" fill="#262238" stroke="#F1EADD" stroke-opacity="0.35"/>
+    <rect x="616" y="660" width="80" height="94" fill="#F1EADD" opacity="0.08"/>
+    <text x="656" y="724" text-anchor="middle" fill="#F1EADD" font-family="'IBM Plex Mono',Consolas,monospace" font-size="34" letter-spacing="3" opacity="0.8">24</text>
+    <g transform="translate(480 742)">
+      <path d="M0 40 q 0 -28 22 -28 q 22 0 22 28" fill="none" stroke="#1C1A2B" stroke-width="12"/>
+      <circle cx="22" cy="54" r="17" fill="#1C1A2B"/>
+      <path d="M38 48 q 18 -18 28 4" fill="none" stroke="#1C1A2B" stroke-width="8"/>
+      <path d="M-4 76 q 26 14 52 0" fill="none" stroke="#1C1A2B" stroke-width="10"/>
+    </g>
+    <g stroke="#F1EADD" stroke-opacity="0.4" stroke-width="2">
+      <path d="M100 360 V 860"/><path d="M82 360 H118"/><path d="M86 430 H114"/>
+    </g>
+    <rect x="150" y="760" width="600" height="12" fill="#171525"/>
+    
+    <rect x="0" y="820" width="900" height="140" fill="url(#mc-fade)"/>
+    
+    <rect x="40" y="40" width="820" height="1120" fill="none" stroke="#FAF6EE" stroke-opacity="0.20"/>
+    <text x="62" y="88" fill="#FAF6EE" fill-opacity="0.82" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" letter-spacing="2.4">游隙收录</text>
+    <text x="838" y="88" text-anchor="end" fill="#FAF6EE" fill-opacity="0.62" font-family="'IBM Plex Mono',Consolas,monospace" font-size="12" letter-spacing="2">PLAYGAP / 2026</text>
+    <line x1="62" y1="108" x2="838" y2="108" stroke="#FAF6EE" stroke-opacity="0.20"/>
+    <text x="62" y="1002" fill="#FAF6EE" font-family="'Noto Serif SC','STZhongsong',serif" font-size="82" font-weight="600" letter-spacing="1">午夜便利店</text>
+    <text x="64" y="1044" fill="#FAF6EE" fill-opacity="0.70" font-family="'IBM Plex Mono',Consolas,monospace" font-size="15" letter-spacing="3.2">MIDNIGHT CONVENIENCE</text>
+    <line x1="62" y1="1080" x2="838" y2="1080" stroke="#FAF6EE" stroke-opacity="0.24"/>
+    <text x="62" y="1118" fill="#FAF6EE" fill-opacity="0.58" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12" letter-spacing="0.6">虚构作品 · 课程示例</text>
+    <text x="838" y="1118" text-anchor="end" fill="#FAF6EE" fill-opacity="0.58" font-family="'IBM Plex Mono',Consolas,monospace" font-size="12" letter-spacing="2">NO. 08</text>
+    <rect x="40" y="40" width="820" height="1120" fill="url(#mc-dots)"/>
+    <rect x="0" y="0" width="900" height="1200" filter="url(#mc-grain)" opacity="0.055" style="mix-blend-mode:multiply"/>
+    
+    </svg>

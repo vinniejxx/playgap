@@ -1,0 +1,37 @@
+{
+  "base": "http://127.0.0.1:8123/",
+  "pages": [
+    {
+      "page": "index.html",
+      "title": "游隙 PLAYGAP｜把有限的时间，交给值得的游戏",
+      "links": 36,
+      "assets": 14
+    },
+    {
+      "page": "library.html",
+      "title": "游戏库｜游隙 PLAYGAP",
+      "links": 50,
+      "assets": 22
+    },
+    {
+      "page": "game-detail.html",
+      "title": "苔原邮差｜游隙 PLAYGAP",
+      "links": 23,
+      "assets": 16
+    },
+    {
+      "page": "features.html",
+      "title": "编辑推荐｜游隙 PLAYGAP",
+      "links": 34,
+      "assets": 13
+    },
+    {
+      "page": "about.html",
+      "title": "关于与投稿｜游隙 PLAYGAP",
+      "links": 12,
+      "assets": 10
+    }
+  ],
+  "unique_urls": 55,
+  "errors": []
+}

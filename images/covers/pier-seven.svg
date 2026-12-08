@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200" role="img" aria-label="第七码头 原创封面">
+    <defs>
+    <filter id="p7-grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.86" numOctaves="2" seed="7" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.5"/></feComponentTransfer>
+    </filter>
+    <pattern id="p7-dots" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="1.2" cy="1.2" r="0.7" fill="#1C242B" opacity="0.10"/>
+    </pattern>
+    
+      <linearGradient id="p7-fade" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#2B3439" stop-opacity="0"/>
+        <stop offset="1" stop-color="#2B3439"/>
+      </linearGradient>
+    </defs>
+    <rect width="900" height="1200" fill="#2B3439"/>
+    
+    <defs>
+      <linearGradient id="p7-sky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#2B3439"/><stop offset="1" stop-color="#6E5A4D"/>
+      </linearGradient>
+      <linearGradient id="p7-water" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#26363B"/><stop offset="1" stop-color="#141F23"/>
+      </linearGradient>
+    </defs>
+    <rect x="0" y="108" width="900" height="830" fill="url(#p7-sky)"/>
+    <text x="760" y="330" text-anchor="end" fill="#F1EADD" fill-opacity="0.08" font-family="'Noto Serif SC',serif" font-size="330" font-weight="700">7</text>
+    <circle cx="672" cy="310" r="64" fill="#D9C7A9" opacity="0.55"/>
+    <rect x="0" y="600" width="900" height="338" fill="url(#p7-water)"/>
+    <g stroke="#8FA6A3" stroke-opacity="0.3">
+      <path d="M0 646 Q 100 636 200 646 T 400 646 T 600 646 T 900 646"/>
+      <path d="M0 700 Q 120 688 240 700 T 480 700 T 720 700 T 900 700"/>
+      <path d="M0 766 Q 120 752 240 766 T 480 766 T 720 766 T 900 766"/>
+      <path d="M0 844 Q 120 830 240 844 T 480 844 T 720 844 T 900 844"/>
+    </g>
+    <g transform="translate(120 420)">
+      <path d="M0 180 L 340 180 L 390 220 L 50 220 Z" fill="#4A3A30"/>
+      <path d="M40 220 L 24 360 L 58 360 L 74 220 Z" fill="#332921"/>
+      <path d="M300 220 L 314 360 L 280 360 L 266 220 Z" fill="#332921"/>
+      <path d="M150 180 L 150 60 L 300 60 L 300 180 Z" fill="#243438"/>
+      <rect x="168" y="78" width="38" height="32" fill="#D9C7A9" opacity="0.45"/>
+      <rect x="224" y="78" width="38" height="32" fill="#D9C7A9" opacity="0.25"/>
+      <path d="M150 60 L 300 60 L 280 34 L 170 34 Z" fill="#38494C"/>
+      <rect x="264" y="20" width="8" height="42" fill="#243438"/>
+      <circle cx="268" cy="18" r="7" fill="#B84A2C"/>
+      <path d="M0 180 H 390" stroke="#6B5848" stroke-width="4"/>
+    </g>
+    <g transform="translate(470 650)">
+      <rect x="0" y="0" width="14" height="120" fill="#4A3A30"/>
+      <path d="M-20 0 H 34 L 22 -22 H -8 Z" fill="#4A3A30"/>
+      <circle cx="7" cy="-30" r="8" fill="#C56A45"/>
+    </g>
+    <g stroke="#D9C7A9" stroke-opacity="0.4" stroke-width="1.5">
+      <path d="M0 220 H 900"/><path d="M0 250 H 900"/>
+    </g>
+    
+    <rect x="0" y="820" width="900" height="140" fill="url(#p7-fade)"/>
+    
+    <rect x="40" y="40" width="820" height="1120" fill="none" stroke="#FAF6EE" stroke-opacity="0.20"/>
+    <text x="62" y="88" fill="#FAF6EE" fill-opacity="0.82" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" letter-spacing="2.4">游隙收录</text>
+    <text x="838" y="88" text-anchor="end" fill="#FAF6EE" fill-opacity="0.62" font-family="'IBM Plex Mono',Consolas,monospace" font-size="12" letter-spacing="2">PLAYGAP / 2026</text>
+    <line x1="62" y1="108" x2="838" y2="108" stroke="#FAF6EE" stroke-opacity="0.20"/>
+    <text x="62" y="1002" fill="#FAF6EE" font-family="'Noto Serif SC','STZhongsong',serif" font-size="82" font-weight="600" letter-spacing="1">第七码头</text>
+    <text x="64" y="1044" fill="#FAF6EE" fill-opacity="0.70" font-family="'IBM Plex Mono',Consolas,monospace" font-size="15" letter-spacing="3.2">PIER SEVEN</text>
+    <line x1="62" y1="1080" x2="838" y2="1080" stroke="#FAF6EE" stroke-opacity="0.24"/>
+    <text x="62" y="1118" fill="#FAF6EE" fill-opacity="0.58" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12" letter-spacing="0.6">虚构作品 · 课程示例</text>
+    <text x="838" y="1118" text-anchor="end" fill="#FAF6EE" fill-opacity="0.58" font-family="'IBM Plex Mono',Consolas,monospace" font-size="12" letter-spacing="2">NO. 10</text>
+    <rect x="40" y="40" width="820" height="1120" fill="url(#p7-dots)"/>
+    <rect x="0" y="0" width="900" height="1200" filter="url(#p7-grain)" opacity="0.055" style="mix-blend-mode:multiply"/>
+    
+    </svg>

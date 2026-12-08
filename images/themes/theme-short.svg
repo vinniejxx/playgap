@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="只有半小时，也能好好玩 专题封面">
+    <defs>
+      <filter id="t1-grain" x="0" y="0" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.86" numOctaves="2" seed="9" stitchTiles="stitch" result="n"/>
+        <feColorMatrix in="n" type="saturate" values="0"/>
+        <feComponentTransfer><feFuncA type="linear" slope="0.5"/></feComponentTransfer>
+      </filter>
+      <linearGradient id="t1-fade" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#F1EADD" stop-opacity="0"/><stop offset="1" stop-color="#F1EADD"/>
+      </linearGradient>
+    </defs>
+    <rect width="1200" height="800" fill="#F1EADD"/>
+    
+<circle cx="890" cy="328" r="214" fill="#DDE7DD" opacity="0.75"/>
+<g transform="translate(760 150)">
+  <path d="M0 34 H 280 V 62 H 0 Z" fill="#1C242B"/>
+  <path d="M0 388 H 280 V 416 H 0 Z" fill="#1C242B"/>
+  <path d="M28 62 L 252 62 L 166 210 L 252 372 L 28 372 L 114 210 Z" fill="#FAF6EE" stroke="#1C242B" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M92 92 L 188 92 L 140 182 Z" fill="#D9A441"/>
+  <path d="M92 344 L 188 344 L 140 272 Z" fill="#B84A2C"/>
+  <path d="M140 204 V 262" stroke="#B84A2C" stroke-width="6" stroke-linecap="round"/>
+  <path d="M56 34 V 14 H 224 V 34" fill="none" stroke="#1C242B" stroke-width="7"/>
+</g>
+<g stroke="#1C242B" stroke-width="2" opacity="0.35">
+  <path d="M500 180 h 34 M517 163 v 34"/><path d="M540 600 h 24 M552 588 v 24"/><path d="M1080 580 h 30 M1095 565 v 30"/>
+</g>
+<path d="M510 460 C 600 380 660 470 720 380" fill="none" stroke="#1C242B" stroke-opacity="0.22" stroke-width="2" stroke-dasharray="3 10"/>
+<text x="510" y="520" fill="#1C242B" fill-opacity="0.45" font-family="'IBM Plex Mono',monospace" font-size="13" letter-spacing="2">30 MIN / ONE SITTING</text>
+
+    <rect y="500" width="1200" height="150" fill="url(#t1-fade)"/>
+    <rect x="36" y="36" width="1128" height="728" fill="none" stroke="#1C242B" stroke-opacity="0.20"/>
+    <text x="72" y="88" fill="#1C242B" font-family="'Noto Sans SC',sans-serif" font-size="15" letter-spacing="2.6">主题策展 / 01</text>
+    <text x="1128" y="88" text-anchor="end" fill="#1C242B" fill-opacity="0.62" font-family="'IBM Plex Mono',Consolas,monospace" font-size="12" letter-spacing="2">CURATED / SHORT SESSIONS</text>
+    <line x1="72" y1="108" x2="1128" y2="108" stroke="#1C242B" stroke-opacity="0.20"/>
+    <text x="72" y="560" fill="#1C242B" font-family="'Noto Serif SC',serif" font-size="54" font-weight="600">只有半小时，</text><text x="72" y="624" fill="#1C242B" font-family="'Noto Serif SC',serif" font-size="54" font-weight="600">也能好好玩</text>
+    <text x="72" y="700" fill="#1C242B" fill-opacity="0.64" font-family="'Noto Sans SC',sans-serif" font-size="17" letter-spacing="1">一次坐下，就能完成一小段完整体验。</text>
+    <line x1="72" y1="724" x2="1128" y2="724" stroke="#1C242B" stroke-opacity="0.22"/>
+    <text x="72" y="752" fill="#1C242B" fill-opacity="0.56" font-family="'Noto Sans SC',sans-serif" font-size="12" letter-spacing="1.4">游隙 PLAYGAP · 编辑策展</text>
+    <text x="1128" y="752" text-anchor="end" fill="#1C242B" fill-opacity="0.62" font-family="'IBM Plex Mono',Consolas,monospace" font-size="12" letter-spacing="2">04 款游戏</text>
+    <rect width="1200" height="800" filter="url(#t1-grain)" opacity="0.05" style="mix-blend-mode:multiply"/>
+    </svg>

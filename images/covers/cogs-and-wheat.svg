@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200" role="img" aria-label="齿轮与麦穗 原创封面">
+    <defs>
+    <filter id="cw-grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.86" numOctaves="2" seed="7" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.5"/></feComponentTransfer>
+    </filter>
+    <pattern id="cw-dots" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="1.2" cy="1.2" r="0.7" fill="#1C242B" opacity="0.10"/>
+    </pattern>
+    
+      <linearGradient id="cw-fade" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#C99A5B" stop-opacity="0"/>
+        <stop offset="1" stop-color="#C99A5B"/>
+      </linearGradient>
+    </defs>
+    <rect width="900" height="1200" fill="#C99A5B"/>
+    
+    <rect x="0" y="108" width="900" height="830" fill="#C99A5B"/>
+    <path d="M0 690 Q 220 640 450 678 T 900 650 V938 H0Z" fill="#A66A3C"/>
+    <path d="M0 742 Q 230 694 450 730 T 900 704 V938 H0Z" fill="#7B4E2F" opacity="0.6"/>
+    <g fill="none" stroke="#F1EADD" stroke-opacity="0.3">
+      <path d="M0 742 Q 230 694 450 730 T 900 704"/><path d="M0 778 Q 230 734 450 768 T 900 742"/><path d="M0 816 Q 230 772 450 806 T 900 780"/>
+    </g>
+    <circle cx="640" cy="420" r="196" fill="none" stroke="#8A5A32" stroke-width="2" opacity="0.4"/>
+    <g opacity="0.95"><rect x="628" y="278" width="24" height="44" rx="6" fill="#8A5A32" transform="rotate(0.0 640 420)"/><rect x="628" y="278" width="24" height="44" rx="6" fill="#8A5A32" transform="rotate(22.5 640 420)"/><rect x="628" y="278" width="24" height="44" rx="6" fill="#8A5A32" transform="rotate(45.0 640 420)"/><rect x="628" y="278" width="24" height="44" rx="6" fill="#8A5A32" transform="rotate(67.5 640 420)"/><rect x="628" y="278" width="24" height="44" rx="6" fill="#8A5A32" transform="rotate(90.0 640 420)"/><rect x="628" y="278" width="24" height="44" rx="6" fill="#8A5A32" transform="rotate(112.5 640 420)"/><rect x="628" y="278" width="24" height="44" rx="6" fill="#8A5A32" transform="rotate(135.0 640 420)"/><rect x="628" y="278" width="24" height="44" rx="6" fill="#8A5A32" transform="rotate(157.5 640 420)"/><rect x="628" y="278" width="24" height="44" rx="6" fill="#8A5A32" transform="rotate(180.0 640 420)"/><rect x="628" y="278" width="24" height="44" rx="6" fill="#8A5A32" transform="rotate(202.5 640 420)"/><rect x="628" y="278" width="24" height="44" rx="6" fill="#8A5A32" transform="rotate(225.0 640 420)"/><rect x="628" y="278" width="24" height="44" rx="6" fill="#8A5A32" transform="rotate(247.5 640 420)"/><rect x="628" y="278" width="24" height="44" rx="6" fill="#8A5A32" transform="rotate(270.0 640 420)"/><rect x="628" y="278" width="24" height="44" rx="6" fill="#8A5A32" transform="rotate(292.5 640 420)"/><rect x="628" y="278" width="24" height="44" rx="6" fill="#8A5A32" transform="rotate(315.0 640 420)"/><rect x="628" y="278" width="24" height="44" rx="6" fill="#8A5A32" transform="rotate(337.5 640 420)"/></g>
+    <circle cx="640" cy="420" r="170" fill="#F1EADD"/>
+    <circle cx="640" cy="420" r="170" fill="none" stroke="#8A5A32" stroke-width="10"/>
+    <circle cx="640" cy="420" r="120" fill="none" stroke="#C99A5B" stroke-width="26" stroke-dasharray="18 12"/>
+    <circle cx="640" cy="420" r="58" fill="#A66A3C"/>
+    <circle cx="640" cy="420" r="28" fill="#F1EADD"/>
+    <g transform="translate(210 600)">
+      <path d="M6 330 Q 48 150 104 330" fill="none" stroke="#5C4127" stroke-width="4"/>
+      <path d="M74 330 Q 106 174 150 330" fill="none" stroke="#5C4127" stroke-width="4"/>
+      <g fill="#F1EADD">
+        <ellipse cx="48" cy="240" rx="8" ry="20" transform="rotate(-28 48 240)"/>
+        <ellipse cx="68" cy="270" rx="8" ry="20" transform="rotate(-12 68 270)"/>
+        <ellipse cx="42" cy="294" rx="8" ry="18" transform="rotate(-42 42 294)"/>
+      </g>
+      <g fill="#E0B96D">
+        <ellipse cx="122" cy="220" rx="7" ry="18" transform="rotate(18 122 220)"/>
+        <ellipse cx="132" cy="252" rx="7" ry="18" transform="rotate(2 132 252)"/>
+        <ellipse cx="116" cy="286" rx="7" ry="16" transform="rotate(34 116 286)"/>
+      </g>
+    </g>
+    <g transform="translate(760 706)">
+      <path d="M0 40 L 70 0 L 96 46 L 26 86 Z" fill="#41534A"/>
+      <path d="M26 30 L 58 8 L 74 38 L 40 58 Z" fill="#E1C38E"/>
+      <rect x="74" y="58" width="34" height="44" fill="#41534A"/>
+    </g>
+    <g stroke="#5C4127" stroke-opacity="0.5" stroke-width="2">
+      <path d="M480 760 q 20 -20 40 0"/><path d="M512 790 q 18 -18 36 0"/>
+    </g>
+    
+    <rect x="0" y="820" width="900" height="140" fill="url(#cw-fade)"/>
+    
+    <rect x="40" y="40" width="820" height="1120" fill="none" stroke="#1C242B" stroke-opacity="0.20"/>
+    <text x="62" y="88" fill="#1C242B" fill-opacity="0.82" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" letter-spacing="2.4">游隙收录</text>
+    <text x="838" y="88" text-anchor="end" fill="#1C242B" fill-opacity="0.62" font-family="'IBM Plex Mono',Consolas,monospace" font-size="12" letter-spacing="2">PLAYGAP / 2026</text>
+    <line x1="62" y1="108" x2="838" y2="108" stroke="#1C242B" stroke-opacity="0.20"/>
+    <text x="62" y="1002" fill="#1C242B" font-family="'Noto Serif SC','STZhongsong',serif" font-size="82" font-weight="600" letter-spacing="1">齿轮与麦穗</text>
+    <text x="64" y="1044" fill="#1C242B" fill-opacity="0.70" font-family="'IBM Plex Mono',Consolas,monospace" font-size="15" letter-spacing="3.2">COGS &amp; WHEAT</text>
+    <line x1="62" y1="1080" x2="838" y2="1080" stroke="#1C242B" stroke-opacity="0.24"/>
+    <text x="62" y="1118" fill="#1C242B" fill-opacity="0.58" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12" letter-spacing="0.6">虚构作品 · 课程示例</text>
+    <text x="838" y="1118" text-anchor="end" fill="#1C242B" fill-opacity="0.58" font-family="'IBM Plex Mono',Consolas,monospace" font-size="12" letter-spacing="2">NO. 06</text>
+    <rect x="40" y="40" width="820" height="1120" fill="url(#cw-dots)"/>
+    <rect x="0" y="0" width="900" height="1200" filter="url(#cw-grain)" opacity="0.055" style="mix-blend-mode:multiply"/>
+    
+    </svg>

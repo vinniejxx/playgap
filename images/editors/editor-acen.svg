@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="编辑插画头像">
+  <defs>
+    <clipPath id="ea-clip"><rect width="240" height="240" rx="36"/></clipPath>
+  </defs>
+  <g clip-path="url(#ea-clip)">
+    <rect width="240" height="240" fill="#C99A5B"/>
+    <circle cx="196" cy="46" r="52" fill="#FAF6EE" opacity="0.18"/>
+    <path d="M34 240 Q 42 168 120 162 Q 198 168 206 240 Z" fill="#3E5F4E"/>
+    <circle cx="120" cy="104" r="54" fill="#E8C4A2"/>
+    <path d="M64 104 Q 58 48 120 44 Q 182 48 176 104 Q 168 78 148 68 Q 120 80 92 68 Q 72 78 64 104 Z" fill="#2E3338"/>
+    <g fill="none" stroke="#1C242B" stroke-width="2.6"><circle cx="99" cy="109" r="13"/><circle cx="141" cy="109" r="13"/><path d="M112 109 H 128"/></g>
+    <circle cx="100" cy="108" r="3.6" fill="#1C242B"/>
+    <circle cx="140" cy="108" r="3.6" fill="#1C242B"/>
+    <path d="M110 132 Q 120 138 130 132" fill="none" stroke="#1C242B" stroke-width="2.6" stroke-linecap="round"/>
+  </g>
+</svg>

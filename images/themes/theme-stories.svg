@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="故事结束以后，还会想起 专题封面">
+    <defs>
+      <filter id="t4-grain" x="0" y="0" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.86" numOctaves="2" seed="9" stitchTiles="stitch" result="n"/>
+        <feColorMatrix in="n" type="saturate" values="0"/>
+        <feComponentTransfer><feFuncA type="linear" slope="0.5"/></feComponentTransfer>
+      </filter>
+      <linearGradient id="t4-fade" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#182338" stop-opacity="0"/><stop offset="1" stop-color="#182338"/>
+      </linearGradient>
+    </defs>
+    <rect width="1200" height="800" fill="#182338"/>
+    
+<rect x="0" y="108" width="1200" height="380" fill="#182338"/>
+<g fill="#F3E8D6" opacity="0.7">
+  <circle cx="640" cy="170" r="2"/><circle cx="750" cy="230" r="1.6"/><circle cx="880" cy="150" r="2.4"/><circle cx="1010" cy="250" r="1.5"/><circle cx="1110" cy="190" r="2"/><circle cx="580" cy="280" r="1.4"/>
+</g>
+<ellipse cx="900" cy="360" rx="310" ry="90" fill="none" stroke="#D5A85E" stroke-opacity="0.35" transform="rotate(-12 900 360)"/>
+<g transform="translate(700 280)">
+  <path d="M0 170 Q 100 120 200 150 Q 300 120 400 170 L 400 300 Q 300 250 200 280 Q 100 250 0 300 Z" fill="#F1EADD"/>
+  <path d="M200 150 V 280" stroke="#B7A88E" stroke-width="3"/>
+  <path d="M0 170 Q 100 120 200 150 Q 300 120 400 170" fill="none" stroke="#D5A85E" stroke-width="3"/>
+  <path d="M50 200 Q 120 176 180 194 M50 232 Q 120 208 180 226 M220 194 Q 280 176 350 200 M220 226 Q 280 208 350 232" fill="none" stroke="#A89B84" stroke-width="2" opacity="0.55"/>
+</g>
+<path d="M900 280 L 928 336 L 990 344 L 944 386 L 956 448 L 900 418 L 844 448 L 856 386 L 810 344 L 872 336 Z" fill="#D5A85E" opacity="0.9"/>
+<g fill="#B84A2C"><circle cx="1110" cy="430" r="7"/><circle cx="620" cy="340" r="5"/></g>
+<text x="120" y="540" fill="#FAF6EE" fill-opacity="0.7" font-family="'IBM Plex Mono',monospace" font-size="13" letter-spacing="2">STORIES / CONTENT NOTES</text>
+
+    <rect y="500" width="1200" height="150" fill="url(#t4-fade)"/>
+    <rect x="36" y="36" width="1128" height="728" fill="none" stroke="#FAF6EE" stroke-opacity="0.20"/>
+    <text x="72" y="88" fill="#FAF6EE" font-family="'Noto Sans SC',sans-serif" font-size="15" letter-spacing="2.6">主题策展 / 04</text>
+    <text x="1128" y="88" text-anchor="end" fill="#FAF6EE" fill-opacity="0.62" font-family="'IBM Plex Mono',Consolas,monospace" font-size="12" letter-spacing="2">CURATED / STORIES</text>
+    <line x1="72" y1="108" x2="1128" y2="108" stroke="#FAF6EE" stroke-opacity="0.20"/>
+    <text x="72" y="560" fill="#FAF6EE" font-family="'Noto Serif SC',serif" font-size="54" font-weight="600">故事结束以后，</text><text x="72" y="624" fill="#FAF6EE" font-family="'Noto Serif SC',serif" font-size="54" font-weight="600">还会想起</text>
+    <text x="72" y="700" fill="#FAF6EE" fill-opacity="0.64" font-family="'Noto Sans SC',sans-serif" font-size="17" letter-spacing="1">含少量内容提示，请按承受度选择。</text>
+    <line x1="72" y1="724" x2="1128" y2="724" stroke="#FAF6EE" stroke-opacity="0.22"/>
+    <text x="72" y="752" fill="#FAF6EE" fill-opacity="0.56" font-family="'Noto Sans SC',sans-serif" font-size="12" letter-spacing="1.4">游隙 PLAYGAP · 编辑策展</text>
+    <text x="1128" y="752" text-anchor="end" fill="#FAF6EE" fill-opacity="0.62" font-family="'IBM Plex Mono',Consolas,monospace" font-size="12" letter-spacing="2">04 款游戏</text>
+    <rect width="1200" height="800" filter="url(#t4-grain)" opacity="0.05" style="mix-blend-mode:multiply"/>
+    </svg>

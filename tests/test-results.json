@@ -1,0 +1,93 @@
+{
+  "nav": {
+    "before": {
+      "expanded": "false",
+      "nav": "none",
+      "sw": 390
+    },
+    "opened": {
+      "expanded": "true",
+      "nav": "block",
+      "label": "关闭菜单",
+      "open": true
+    },
+    "closed": {
+      "expanded": "false",
+      "open": false
+    },
+    "screenshot": "tests\\screenshots\\mobile-nav-open.png"
+  },
+  "backToTop": {
+    "before": {
+      "visible": true,
+      "y": 1000,
+      "sw": 1440
+    },
+    "after": {
+      "y": 0,
+      "visible": false
+    },
+    "screenshot": "tests\\screenshots\\back-to-top.png"
+  },
+  "form": {
+    "empty": {
+      "nameError": false,
+      "emailError": false,
+      "messageError": false,
+      "consentError": false,
+      "status": "请先补全标红的必填项。",
+      "invalid": "true",
+      "focus": "contact-name"
+    },
+    "filled": {
+      "status": "校验通过，正在打开邮件客户端，请在邮件中确认发送。",
+      "state": "success",
+      "buttonDisabled": true,
+      "nameInvalid": "false",
+      "allErrorsHidden": true
+    },
+    "screenshots": [
+      "tests\\screenshots\\form-validation.png",
+      "tests\\screenshots\\form-success.png"
+    ]
+  },
+  "pages": {
+    "index.html": {
+      "title": "游隙 PLAYGAP｜把有限的时间，交给值得的游戏",
+      "sheets": 5,
+      "brokenImages": [],
+      "sw": 1440,
+      "iw": 1440
+    },
+    "library.html": {
+      "title": "游戏库｜游隙 PLAYGAP",
+      "sheets": 5,
+      "brokenImages": [],
+      "sw": 1440,
+      "iw": 1440
+    },
+    "game-detail.html": {
+      "title": "苔原邮差｜游隙 PLAYGAP",
+      "sheets": 5,
+      "brokenImages": [],
+      "sw": 1440,
+      "iw": 1440
+    },
+    "features.html": {
+      "title": "编辑推荐｜游隙 PLAYGAP",
+      "sheets": 5,
+      "brokenImages": [],
+      "sw": 1440,
+      "iw": 1440
+    },
+    "about.html": {
+      "title": "关于与投稿｜游隙 PLAYGAP",
+      "sheets": 5,
+      "brokenImages": [],
+      "sw": 1440,
+      "iw": 1440
+    }
+  },
+  "consoleErrors": [],
+  "generatedAt": "2026-12-08T13:00:00+08:00"
+}

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="两个人，一台屏幕 专题封面">
+    <defs>
+      <filter id="t2-grain" x="0" y="0" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.86" numOctaves="2" seed="9" stitchTiles="stitch" result="n"/>
+        <feColorMatrix in="n" type="saturate" values="0"/>
+        <feComponentTransfer><feFuncA type="linear" slope="0.5"/></feComponentTransfer>
+      </filter>
+      <linearGradient id="t2-fade" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#D8806B" stop-opacity="0"/><stop offset="1" stop-color="#D8806B"/>
+      </linearGradient>
+    </defs>
+    <rect width="1200" height="800" fill="#D8806B"/>
+    
+<circle cx="930" cy="300" r="252" fill="#B84A2C" opacity="0.16"/>
+<g transform="translate(772 116)">
+  <rect width="336" height="248" rx="18" fill="#1C242B"/>
+  <rect x="14" y="14" width="308" height="196" rx="9" fill="#26363C"/>
+  <path d="M150 220 H 186 L 198 264 H 138 Z" fill="#1C242B"/>
+  <rect x="118" y="262" width="100" height="12" rx="6" fill="#1C242B"/>
+  <circle cx="96" cy="132" r="30" fill="#FAF6EE"/>
+  <circle cx="240" cy="132" r="30" fill="#B84A2C"/>
+  <path d="M86 120 q 5 -4 10 0 M102 120 q 5 -4 10 0" stroke="#1C242B" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M230 120 q 5 -4 10 0 M246 120 q 5 -4 10 0" stroke="#FAF6EE" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M104 152 q 12 10 24 0 M232 152 q 12 10 24 0" stroke="#1C242B" stroke-width="2" stroke-opacity="0.5" fill="none"/>
+  <path d="M126 178 q 42 28 84 0" fill="none" stroke="#D9A441" stroke-width="4" stroke-linecap="round"/>
+  <text x="24" y="188" fill="#FAF6EE" fill-opacity="0.45" font-family="'IBM Plex Mono',monospace" font-size="11" letter-spacing="2">P1</text>
+  <text x="286" y="188" text-anchor="end" fill="#FAF6EE" fill-opacity="0.45" font-family="'IBM Plex Mono',monospace" font-size="11" letter-spacing="2">P2</text>
+</g>
+<g transform="translate(704 432) rotate(-12)">
+  <path d="M28 0 H 112 Q 142 0 148 30 L 158 70 Q 161 88 144 91 Q 131 93 124 78 L 112 56 H 28 L 16 78 Q 9 93 -4 91 Q -21 88 -18 70 L -8 30 Q -2 0 28 0 Z" fill="#FAF6EE"/>
+  <circle cx="26" cy="40" r="6" fill="#1C242B" opacity="0.55"/><circle cx="44" cy="40" r="6" fill="#1C242B" opacity="0.55"/>
+  <circle cx="120" cy="34" r="6" fill="#B84A2C"/><circle cx="132" cy="47" r="6" fill="#B84A2C" opacity="0.7"/>
+</g>
+<g transform="translate(1030 448) rotate(12)">
+  <path d="M28 0 H 112 Q 142 0 148 30 L 158 70 Q 161 88 144 91 Q 131 93 124 78 L 112 56 H 28 L 16 78 Q 9 93 -4 91 Q -21 88 -18 70 L -8 30 Q -2 0 28 0 Z" fill="#1C242B"/>
+  <circle cx="26" cy="40" r="6" fill="#FAF6EE" opacity="0.75"/><circle cx="44" cy="40" r="6" fill="#FAF6EE" opacity="0.75"/>
+  <circle cx="120" cy="34" r="6" fill="#B84A2C"/><circle cx="132" cy="47" r="6" fill="#B84A2C" opacity="0.7"/>
+</g>
+<path d="M752 506 C 790 560 850 548 888 512 C 926 476 978 492 1016 536" fill="none" stroke="#FAF6EE" stroke-opacity="0.5" stroke-width="3" stroke-dasharray="2 8"/>
+<g stroke="#FAF6EE" stroke-width="2" opacity="0.4">
+  <path d="M580 190 h 40 M600 170 v 40"/><path d="M1130 560 h 34 M1147 543 v 34"/>
+</g>
+<text x="560" y="580" fill="#FAF6EE" fill-opacity="0.7" font-family="'IBM Plex Mono',monospace" font-size="13" letter-spacing="2">2 PLAYERS / ONE SCREEN</text>
+
+    <rect y="500" width="1200" height="150" fill="url(#t2-fade)"/>
+    <rect x="36" y="36" width="1128" height="728" fill="none" stroke="#FAF6EE" stroke-opacity="0.20"/>
+    <text x="72" y="88" fill="#FAF6EE" font-family="'Noto Sans SC',sans-serif" font-size="15" letter-spacing="2.6">主题策展 / 02</text>
+    <text x="1128" y="88" text-anchor="end" fill="#FAF6EE" fill-opacity="0.62" font-family="'IBM Plex Mono',Consolas,monospace" font-size="12" letter-spacing="2">CURATED / LOCAL CO-OP</text>
+    <line x1="72" y1="108" x2="1128" y2="108" stroke="#FAF6EE" stroke-opacity="0.20"/>
+    <text x="72" y="560" fill="#FAF6EE" font-family="'Noto Serif SC',serif" font-size="54" font-weight="600">两个人，</text><text x="72" y="624" fill="#FAF6EE" font-family="'Noto Serif SC',serif" font-size="54" font-weight="600">一台屏幕</text>
+    <text x="72" y="700" fill="#FAF6EE" fill-opacity="0.64" font-family="'Noto Sans SC',sans-serif" font-size="17" letter-spacing="1">适合朋友来家里，也适合想一起笑的时刻。</text>
+    <line x1="72" y1="724" x2="1128" y2="724" stroke="#FAF6EE" stroke-opacity="0.22"/>
+    <text x="72" y="752" fill="#FAF6EE" fill-opacity="0.56" font-family="'Noto Sans SC',sans-serif" font-size="12" letter-spacing="1.4">游隙 PLAYGAP · 编辑策展</text>
+    <text x="1128" y="752" text-anchor="end" fill="#FAF6EE" fill-opacity="0.62" font-family="'IBM Plex Mono',Consolas,monospace" font-size="12" letter-spacing="2">03 款游戏</text>
+    <rect width="1200" height="800" filter="url(#t2-grain)" opacity="0.05" style="mix-blend-mode:multiply"/>
+    </svg>
